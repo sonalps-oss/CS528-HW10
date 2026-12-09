@@ -1,0 +1,6 @@
+project_id            = "directed-fabric-508221-d2"
+region                = "us-central1"
+existing_bucket       = "sonal-graph-2026-sps"
+web_machine_type      = "e2-small"
+reporter_machine_type = "e2-small"
+sql_tier              = "db-g1-small"
